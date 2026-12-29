@@ -27,7 +27,7 @@ pipeline {
         stage('Create Package') {
             steps {
                 echo "Creating a package"
-                sh "tar -cvf app.tar /tmp/code/*.py"
+                sh "tar -cvf app.tar *.py"
             }
         }
     }
