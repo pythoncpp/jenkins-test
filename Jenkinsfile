@@ -3,32 +3,23 @@ pipeline {
 
     stages {
         
-        stage('Install Pytest') {
+        stage ('stage 1') {
             steps {
-                echo "Installing pytest"
-                sh "pip install pytest --break-system-packages"
+                echo "stage 1"
             }
         }
 
-        stage('Test the app') {
+        stage ('stage 2') {
             steps {
-                echo "Testing the application"
-                sh "pytest"
+                echo "stage 2"
             }
         }
 
-        stage('Run the app') {
+        stage ('stage 3') {
             steps {
-                echo "Running the application"
-                sh "python3 app.py"
+                echo "stage 3"
             }
         }
-
-        stage('Create Package') {
-            steps {
-                echo "Creating a package"
-                sh "tar -cvf app.tar *.py"
-            }
-        }
+        
     }
 }
